@@ -1,8 +1,4 @@
 
-Copia este texto y guárdalo como un archivo llamado **`README.md`** dentro de la carpeta del proyecto (`C:\Users\Milton\Downloads\ig_benford`):
-
----
-
 ````markdown
 # 📊 IG Benford Analyzer
 
